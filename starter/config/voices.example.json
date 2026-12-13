@@ -1,0 +1,12 @@
+{
+  "cast": {
+    "narrator": {"voice": "PLACEHOLDER01", "kind": "narrator", "style": "distinctive"},
+    "passenger": {"voice": "PLACEHOLDER02", "kind": "character", "style": "natural"},
+    "attendant": {"voice": "PLACEHOLDER03", "kind": "character", "style": "natural"}
+  },
+  "lines": [
+    {"id": "opening", "role": "narrator", "intent": "Let the audience worry about Rani. Keep the date a surprise.", "emotion": "Curious, careful to sound calm", "text": "That was the last train."},
+    {"id": "question", "role": "attendant", "intent": "Find out if Rani needs help.", "emotion": "Concerned, voice dropping at the end", "text": "Was that your train?"},
+    {"id": "answer", "role": "passenger", "intent": "Reassure the attendant as you show the ticket.", "emotion": "Embarrassment giving way to relief", "text": "No. [relieved] I’m a day early."}
+  ]
+}
