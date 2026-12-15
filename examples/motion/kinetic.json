@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "tokens": "tokens.json",
+  "background": "$paper",
+  "camera": {"keys":[[0,[0,30]], [32,[0,0],"out"]]},
+  "layouts": {
+    "4:5": {"question":{"y":"14%"}, "answer":{"y":"34%","size":300}, "dial":{"y":"67%","scale":0.78}},
+    "1:1": {"question":{"y":"13%"}, "answer":{"y":"36%","size":283}, "dial":{"y":"69%","scale":0.63}},
+    "16:9": {"question":{"x":"26%","y":"41%","size":84}, "answer":{"x":"26%","y":"62%","size":246},
+             "dial":{"x":"74%","y":"50%","scale":0.92}}
+  },
+  "nodes": [
+    {"id":"dial", "type":"group", "x":"50%", "y":"65%", "depth":0.75,
+     "children":[
+       {"id":"rim", "type":"shape", "ellipse":true, "x":-416, "y":-416, "w":832, "h":832,
+        "stroke":"$ink", "width":5},
+       {"id":"equator", "type":"path", "d":"M-415 0H415 M0 -415V415 M-294 -294L294 294 M-294 294L294 -294",
+        "stroke":"$ink", "width":2, "opacity":0.5},
+       {"id":"ticks", "type":"path", "stroke":"$ink", "width":6, "d":"M405 0L364 0 M403 35L387 34 M399 70L382 67 M391 105L352 94 M381 139L365 133 M367 171L352 164 M351 202L315 182 M332 232L318 223 M310 260L297 249 M286 286L257 257 M260 310L249 297 M232 332L223 318 M203 351L182 315 M171 367L164 352 M139 381L133 365 M105 391L94 352 M70 399L67 382 M35 403L34 387 M0 405L0 364 M-35 403L-34 387 M-70 399L-67 382 M-105 391L-94 352 M-139 381L-133 365 M-171 367L-164 352 M-202 351L-182 315 M-232 332L-223 318 M-260 310L-249 297 M-286 286L-257 257 M-310 260L-297 249 M-332 232L-318 223 M-351 203L-315 182 M-367 171L-352 164 M-381 139L-365 133 M-391 105L-352 94 M-399 70L-382 67 M-403 35L-387 34 M-405 0L-364 0 M-403 -35L-387 -34 M-399 -70L-382 -67 M-391 -105L-352 -94 M-381 -139L-365 -133 M-367 -171L-352 -164 M-351 -203L-315 -182 M-332 -232L-318 -223 M-310 -260L-297 -249 M-286 -286L-257 -257 M-260 -310L-249 -297 M-232 -332L-223 -318 M-203 -351L-182 -315 M-171 -367L-164 -352 M-139 -381L-133 -365 M-105 -391L-94 -352 M-70 -399L-67 -382 M-35 -403L-34 -387 M0 -405L0 -364 M35 -403L34 -387 M70 -399L67 -382 M105 -391L94 -352 M139 -381L133 -365 M171 -367L164 -352 M202 -351L182 -315 M232 -332L223 -318 M260 -310L249 -297 M286 -286L257 -257 M310 -260L297 -249 M332 -232L318 -223 M351 -202L315 -182 M367 -171L352 -164 M381 -139L365 -133 M391 -105L352 -94 M399 -70L382 -67 M403 -35L387 -34"},
+       {"id":"latitudes", "type":"path", "width":2, "stroke":"$ink", "opacity":0.48,
+        "d":"M-357 -205Q0 -92 357 -205 M-357 205Q0 92 357 205 M-225 -348Q0 -262 225 -348 M-225 348Q0 262 225 348 M0 -415 C-402 -331 -402 331 0 415 C402 331 402 -331 0 -415 M0 -415 C-154 -331 -154 331 0 415 C154 331 154 -331 0 -415"},
+       {"id":"inner", "type":"shape", "ellipse":true, "x":-358, "y":-358, "w":716, "h":716,
+        "stroke":"$ink", "width":2},
+       {"id":"rose", "type":"group", "rotate":{"keys":[[0,-32],[30,0,"out"]]}, "children":[
+          {"id":"minor", "type":"path", "d":"M-209 -209 L0 -38 L209 -209 L38 0 L209 209 L0 38 L-209 209 L-38 0Z",
+           "fill":"$paper", "stroke":"$ink", "width":3},
+          {"id":"facet", "type":"path", "d":"M0 0L-209 -209L0 -38Z M0 0L209 -209L38 0Z M0 0L209 209L0 38Z M0 0L-209 209L-38 0Z",
+           "fill":"$ink"},
+          {"id":"main", "type":"path", "d":"M0 -331 L54 -54 L331 0 L54 54 L0 331 L-54 54 L-331 0 L-54 -54Z",
+           "fill":"$paper", "stroke":"$ink", "width":4},
+          {"id":"facets", "type":"path", "d":"M0 0V-331L54 -54Z M0 0H331L54 54Z M0 0V331L-54 54Z M0 0H-331L-54 -54Z",
+           "fill":"$ink"}
+       ]},
+       {"id":"needle", "type":"group", "rotate":{"keys":[[0,-112],[28,38,"overshoot"],[38,30,"smooth"]]},
+        "children":[
+          {"id":"south", "type":"path", "d":"M0 385L-47 0H47Z", "fill":"$ink", "stroke":"$paper", "width":5},
+          {"id":"north", "type":"path", "d":"M0 -385L-47 0H47Z", "fill":"$red", "stroke":"$paper", "width":5},
+          {"id":"glint", "type":"path", "d":"M0 -370V-26H39Z", "fill":"$signal"},
+          {"id":"hub", "type":"shape", "ellipse":true, "x":-44,"y":-44,"w":88,"h":88,"fill":"$paper","stroke":"$ink","width":8},
+          {"id":"pin", "type":"shape", "ellipse":true, "x":-17,"y":-17,"w":34,"h":34,"fill":"$red"}
+        ]}
+     ]},
+    {"id":"question", "type":"kinetic", "x":"50%", "y":"17%", "text":"Where is", "font":"$sans", "size":96,
+     "anchor":"middle", "tracking":2, "fill":"$ink", "unit":"word", "stagger":3, "duration":8, "rise":24},
+    {"id":"answer", "type":"kinetic", "x":"50%", "y":"31%", "text":"north?", "font":"$serif", "size":306,
+     "weight":700, "anchor":"middle", "tracking":-9, "fill":"$red", "unit":"letter", "stagger":1,
+     "duration":10, "in":{"mark":"reveal"}, "rise":100},
+    {"id":"wipe", "type":"transition", "direction":"up", "fill":"$night",
+     "progress":{"keys":[[{"mark":"end","offset":-8},0],[{"mark":"end","offset":-1},1,"smooth"]]}}
+  ]
+}

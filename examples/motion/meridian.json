@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "tokens": "tokens.json",
+  "against": "$night",
+  "nodes": [
+    {"id":"caption", "type":"kinetic", "x":"50%", "y":"9%", "anchor":"middle",
+     "text":"MARINE DIAL", "font":"$sans", "size":34, "tracking":9, "fill":"$brass",
+     "unit":"word", "duration":9, "stagger":2, "rise":12},
+    {"id":"left-rule", "type":"path", "x":"50%", "y":"8%", "stroke":"$brass", "width":2,
+     "points":[[-212,0],[-404,0]], "trim":{"keys":[[0,0],[16,1,"out"]]}},
+    {"id":"right-rule", "type":"path", "x":"50%", "y":"8%", "stroke":"$brass", "width":2,
+     "points":[[212,0],[404,0]], "trim":{"keys":[[0,0],[16,1,"out"]]}},
+    {"id":"wordmark", "type":"kinetic", "x":"50%", "y":"19%", "anchor":"middle",
+     "text":"MERIDIAN", "font":"$serif", "size":140, "tracking":12, "fill":"$paper",
+     "unit":"letter", "in":3, "duration":10, "stagger":1, "rise":27},
+    {"id":"specs", "type":"group", "x":"50%", "y":"91%",
+     "opacity":{"keys":[[13,0],[26,1,"smooth"]]}, "children":[
+       {"id":"bezel", "type":"title", "text":"96 mm bezel", "font":"$serif", "size":49,
+        "x":-402, "fill":"$paper"},
+       {"id":"indices", "type":"title", "text":"72 marks · 5°", "font":"$serif", "size":49,
+        "x":402, "anchor":"end", "fill":"$paper"},
+       {"id":"rose", "type":"group", "y":-16, "rotate":{"keys":[[13,-70],[30,0,"out"]]},
+        "children":[
+          {"id":"star", "type":"path", "fill":"$foil",
+           "d":"M0 -36 L7 -7 L32 0 L7 7 L0 36 L-7 7 L-32 0 L-7 -7Z"},
+          {"id":"point", "type":"path", "fill":"$signal", "d":"M0 -36 L7 -7 L0 0 L-7 -7Z"}
+        ]}
+     ]}
+  ]
+}

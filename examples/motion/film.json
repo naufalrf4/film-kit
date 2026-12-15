@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "width": 540, "height": 960, "fps": 24,
+  "shots": [
+    {"id":"utara", "in":0, "out":60, "beat":"The needle settles as the question comes into focus.",
+     "story":{"reveal":8, "hold":36}, "design":{"file":"kinetic.json", "mode":"base"}},
+    {"id":"indeks", "in":0, "out":72, "beat":"Smaller intervals put more marks around the dial.",
+     "design":{"file":"chart.json", "mode":"base"}}
+  ]
+}
