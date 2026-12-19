@@ -1,0 +1,15 @@
+{
+  "description": "Fictional set in metres. The IDs select parts in build.py. No survey or map geometry.",
+  "tracks": [
+    {"id":"898547116","points":[[60,-100],[60,90]]},
+    {"id":"512998830","points":[[71,-100],[71,90]]},
+    {"id":"898547118","points":[[82,-100],[82,90]]}
+  ],
+  "buildings": [
+    {"id":"661773063","ring":[[55,-65],[86,-65],[86,60],[55,60]]},
+    {"id":"121870309","height":27,"ring":[[3,-85],[40,-85],[40,38],[3,38]]},
+    {"id":"west","height":44,"ring":[[-35,50],[-15,50],[-15,80],[-35,80]]},
+    {"id":"north","height":56,"ring":[[10,90],[40,90],[40,120],[10,120]]}
+  ],
+  "paths": []
+}
