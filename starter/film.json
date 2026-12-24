@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "direction": {
+    "premise": "Rani smiles as the last train leaves. Her ticket is for tomorrow.",
+    "audience": "Commuters watching on their phones",
+    "platform": "Reels",
+    "language": "English, no dialogue",
+    "tone": "A moment of panic, then relief",
+    "look": "A cool blue platform after rain. A pool of warm light falls on the ticket.",
+    "sound": "A whistle gives way to the rustle of paper. No music."
+  },
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "render": {
+    "engine": "CYCLES",
+    "samples": 24,
+    "seed": 17,
+    "persistent": true,
+    "color": {
+      "display": "sRGB",
+      "view": "AgX",
+      "look": "None",
+      "exposure": 0,
+      "gamma": 1
+    },
+    "denoise": true
+  },
+  "auto_clean_days": 30,
+  "shared": [],
+  "audio": null,
+  "graphics": [],
+  "shots": [
+    {
+      "id": "platform",
+      "in": 0,
+      "out": 75,
+      "beat": "The last train pulls away.",
+      "camera": {
+        "size": "wide",
+        "angle": "eye",
+        "move": "static",
+        "lens_mm": 32,
+        "span_m": 15,
+        "purpose": "Let the train leave frame right. Rani stays put."
+      },
+      "acting": {
+        "rani": "Follow the train with your eyes, hold your breath, then look down at the ticket."
+      },
+      "story": {
+        "focus_out": "ticket",
+        "min_frames": 45
+      },
+      "inputs": [
+        "shots/platform/brief.md"
+      ]
+    },
+    {
+      "id": "ticket",
+      "in": 0,
+      "out": 45,
+      "beat": "The ticket reads TOMORROW.",
+      "camera": {
+        "size": "insert",
+        "angle": "high",
+        "move": "static",
+        "lens_mm": 70,
+        "purpose": "Hold long enough to read one word."
+      },
+      "story": {
+        "focus_in": "ticket",
+        "transition": "match",
+        "reveal": 4,
+        "hold": 20
+      },
+      "inputs": [
+        "shots/ticket/brief.md"
+      ]
+    }
+  ]
+}
