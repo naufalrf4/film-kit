@@ -1,0 +1,4 @@
+interface:
+  display_name: "Film Director"
+  short_description: "Plan coverage and test a scene in the edit"
+  default_prompt: "Use $film-director to turn this brief into a shot list and identify the first cut to test."

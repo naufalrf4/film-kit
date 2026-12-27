@@ -1,0 +1,4 @@
+interface:
+  display_name: "Film Lookdev"
+  short_description: "Test Blender staging, performance, light and render cost"
+  default_prompt: "Use $film-lookdev to diagnose this animated shot and show which comparison would settle the problem."

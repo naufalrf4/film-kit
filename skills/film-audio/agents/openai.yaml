@@ -1,0 +1,4 @@
+interface:
+  display_name: "Film Audio"
+  short_description: "Direct voice takes, place effects and check the mix"
+  default_prompt: "Use $film-audio to spot this scene, test the dialogue timing and prepare listening notes."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Film Motion"
+  short_description: "Design timed graphics and verify type at delivery size"
+  default_prompt: "Use $film-motion to stage this graphic, test its reveal and check the final crop."
