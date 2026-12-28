@@ -1,0 +1,5 @@
+{
+  "hi": {"title":"Bundaran HI", "origin":[106.8231,-6.1951], "anchor":"Monumen Selamat Datang", "bbox":"106.8206,-6.1976,106.8256,-6.1926"},
+  "blok": {"title":"Blok M", "origin":[106.79768,-6.24434], "anchor":"Plaza Blok M", "bbox":"106.7961,-6.247,106.8011,-6.242"},
+  "solo": {"title":"Pura Mangkunegaran", "origin":[110.82297,-7.56643], "anchor":"Pura Mangkunegaran", "bbox":"110.822,-7.57,110.827,-7.565"}
+}

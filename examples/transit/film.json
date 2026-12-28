@@ -1,0 +1,11 @@
+{
+  "version":1, "fps":24, "width":1080, "height":1920, "auto_clean_days":30,
+  "render":{"engine":"CYCLES","seed":17,"samples":32,"device":"OPTIX","threshold":0.018,"persistent":true},
+  "shared":[".filmkit/modules/blender/rendering/quality.py",".filmkit/modules/blender/tools/batch.py"],"graphics":[],"audio":null,"mix":"mix.json",
+  "shots":[{
+    "id":"arrival","in":0,"out":48,"beat":"The train slows beside Plaza Blok M.",
+    "inputs":["station.blend"],"story":{"min_frames":42,"reveal":41,"hold":6},
+    "grade":{"bloom":0.23,"threshold":0.65,"radius":12,"contrast":1.035,"saturation":1.055},
+    "layers":[{"id":"osm","file":"credit.png","at":[64,1820]}]
+  }]
+}

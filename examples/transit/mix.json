@@ -1,0 +1,9 @@
+{
+  "gain_db":4.6,
+  "cues":[
+    {"id":"rail","shot":"arrival","file":"subway-arrive.wav","bus":"sfx","frame":0,"trim_ms":3800,
+     "length_ms":2000,"gain_db":-5,"fade_in_ms":44,"fade_out_ms":144},
+    {"id":"city","shot":"arrival","file":"city-distant.wav","bus":"ambience","frame":0,"trim_ms":7240,
+     "length_ms":2000,"gain_db":-3,"fade_in_ms":58,"fade_out_ms":110}
+  ]
+}

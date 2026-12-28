@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "fps": 24,
+  "width": 1080,
+  "height": 1920,
+  "render": {
+    "engine": "CYCLES",
+    "samples": 4,
+    "seed": 17
+  },
+  "mix": "mix.json",
+  "shots": [
+    {
+      "id": "closing",
+      "in": 0,
+      "out": 144,
+      "beat": "The upstairs café is locked.",
+      "inputs": [
+        "README.md"
+      ],
+      "story": {
+        "vo": [
+          {
+            "role": "narrator",
+            "id": "narrator",
+            "voice": "narrator-a"
+          }
+        ]
+      }
+    },
+    {
+      "id": "order",
+      "in": 0,
+      "out": 78,
+      "beat": "A receipt prints after closing.",
+      "inputs": [
+        "README.md"
+      ],
+      "story": {
+        "transition": "j-cut",
+        "reveal": 6,
+        "hold": 32,
+        "vo": [
+          {
+            "role": "barista",
+            "id": "barista",
+            "voice": "barista-b",
+            "after_reveal": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "reply",
+      "in": 0,
+      "out": 120,
+      "beat": "The supervisor realizes the app is still taking orders.",
+      "inputs": [
+        "README.md"
+      ],
+      "story": {
+        "vo": [
+          {
+            "role": "supervisor",
+            "id": "supervisor",
+            "voice": "supervisor-c"
+          }
+        ]
+      }
+    }
+  ]
+}
