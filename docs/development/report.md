@@ -2,6 +2,19 @@
 
 Film Kit 1.0.0 is an animation starter kit. The checks below cover local editing, rendering, review and recovery. A production still needs a rights review, a screening and an appropriate delivery test on the intended hardware.
 
+## Local results for 1.0.0
+
+On December 31, 2026, a clean Linux checkout passed all **255 tests** in one run with no skips. The machine used Python 3.14.10, FFmpeg 9.1 and Blender 5.3.0. The 102 offline tests also passed on Python 3.11 and 3.12.
+
+| Check | Result |
+|---|---|
+| `make check` | 94 unit, 8 regression, 109 integration, 28 visual and 16 end-to-end tests passed. Ruff and the documentation checks passed. |
+| [Compass](../../examples/motion/README.md) | The exported file decoded to 132 frames at 24 fps and 540 × 960 pixels. |
+| [Courtyard](../../benchmarks/README.md#start-with-the-courtyard) | The second run reused all 12 frames. Changing the grade required zero new Blender frames. |
+| [Synthetic station](../../examples/transit/README.md) | The contact check tracked eight wheel treads across 48 frames. The train stopped at frame 41. |
+
+Run `python scripts/check.py all --list` to compare your test inventory. The [two English layout checks](../../tests/integration/test_graphics.py) measure the title's safe area and the gap between the lines. Watch the encoded clip to judge reading time.
+
 ## What you can repeat
 
 Run the [test matrix](testing.md) in a clean source checkout. For a visible result, make [the compass edit](../getting-started/start.md) and run [the CPU courtyard rehearsal](../../benchmarks/README.md). The first tests type, timing, graphics and encoding. The second tests a Blender job, a repeat run, frame reuse, a grade change and a second encode.
@@ -19,7 +32,7 @@ Run the [test matrix](testing.md) in a clean source checkout. For a visible resu
 
 The development review on December 30, 2026 found [42 cases](risk-audit.md), including ten critical failures with local fixes and regression checks. These findings describe the paths exercised. The checks use trusted workspaces and synthetic reviewer identities. They cannot authorize a film.
 
-The original suite passed 253 cases without skips across two processes. The first stopped after 232 results, and the remaining 21 passed after the code and discovery order were compared. The cause of that interruption is unknown. The current suite adds [two layout checks](../../tests/integration/test_graphics.py) for the English starter. One checks the safe area and the other measures the gap between the two lines of type. Use `python scripts/check.py all --list` for the current inventory.
+An earlier run stopped after 232 of 253 tests. The remaining 21 passed in a second process. The cause of the interruption is unknown. The full run above includes those 253 tests and the two new layout checks.
 
 Seven archives containing 2,937 files were restored from saved pictures on the same host. The rebuilt MP4s and all 964 decoded frames matched. The five studies with sound also matched at the decoded PCM level. The performances and source audio are private. [Measurements](benchmark.md) describe the settings and [the acting study](../../knowledge/case-studies/acting.md) explains what changed on screen.
 

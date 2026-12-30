@@ -1,0 +1,4 @@
+# Public documentation thumbnails only. Keep production images and render folders out of Git.
+!/siar.webp
+!/compass.webp
+!/platform.webp

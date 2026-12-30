@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192" role="img" aria-labelledby="title desc">
+  <title id="title">Film Kit monogram</title>
+  <desc id="desc">A cream F cut from a film strip and a vermilion K share one stem. A setting sun sits in the opening.</desc>
+  <rect x="2" y="2" width="188" height="188" rx="41" fill="#0a2533" stroke="#39606a" stroke-width="4"/>
+  <path d="M35 35h91l-18 27H68v24h28l-18 27H68v44H35z" fill="#fff0c9"/>
+  <path d="M142 35h26l-45 64 44 58h-37L91 105z" fill="#fb6543"/>
+  <path d="M44 45h13v10H44zm0 23h13v10H44zm0 23h13v10H44zm0 23h13v10H44zm0 23h13v10H44z" fill="#0a2533"/>
+  <circle cx="94" cy="141" r="15" fill="#ffbc59"/>
+</svg>
